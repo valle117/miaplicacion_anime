@@ -21,7 +21,7 @@ $resultado = $conexion->query($sql);
 <body>
 
     <header>
-        <h1>Catálogo de Series de Anime</h1>
+        <h1>Catálogo de Series de Animes 1234</h1>
         <p>Bienvenido: <?php echo $_SESSION["usuario"]; ?></p>
         <a href="logout.php" class="btn-salir">Cerrar sesión</a>
     </header>
